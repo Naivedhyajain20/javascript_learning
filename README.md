@@ -67,6 +67,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/Naivedhyajain20/javascript_learning/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Naivedhyajain20/javascript_learning/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Naivedhyajain20/javascript_learning/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |
@@ -88,6 +89,7 @@
 | [0067-add-binary](https://github.com/Naivedhyajain20/javascript_learning/tree/master/0067-add-binary) |
 | [0205-isomorphic-strings](https://github.com/Naivedhyajain20/javascript_learning/tree/master/0205-isomorphic-strings) |
 | [0451-sort-characters-by-frequency](https://github.com/Naivedhyajain20/javascript_learning/tree/master/0451-sort-characters-by-frequency) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Naivedhyajain20/javascript_learning/tree/master/3884-first-matching-character-from-both-ends) |
 ## Number Theory
 |  |
 | ------- |
